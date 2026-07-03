@@ -1,0 +1,5 @@
+# Local agent-skills configuration — not part of the public profile repo
+CLAUDE.md
+docs/
+.scratch/
+.claude/
